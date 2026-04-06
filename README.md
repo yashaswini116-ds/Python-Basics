@@ -1,2 +1,2 @@
 # Python-Basics
-Python Fundamentals for Data Science – includes algorithms, logical programs, and core programming concepts.
+A structured collection of Python fundamentals for Data Science, covering algorithms, problem-solving, and core programming concepts.
